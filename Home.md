@@ -14,6 +14,7 @@ Welcome to elematic's wiki, serving as the documentation for the package. elemat
 # See Also
 - [MatEditor](https://docs.welsim.com/mateditor/mateditor_overview/): a free material editor software program for engineers.
 - [BT-MatML-Editor](https://github.com/P-McG/BT-MatML-Editor): a text editor for the MatML 3.1 XML Schema.
+- [matml](https://www.mathworks.com/matlabcentral/fileexchange/19686-matml): converts between MATLAB and MatML data.
 
 # License
 Copyright is released under the [MIT](https://choosealicense.com/licenses/mit/) license.
