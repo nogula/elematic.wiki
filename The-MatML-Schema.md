@@ -178,3 +178,4 @@ Numerous literature have been published on the history, development, and applica
 # References & Further Reading
 - A. S. Varde, E. F. Begley, and S. Fahrenholz-Mann, ‘MatML: XML for information exchange with materials property data’, in Proceedings of the 4th International Workshop on Data Mining Standards, Services and Platforms, Philadelphia, Pennsylvania, 2006, pp. 47–54. [Online]. Available: https://web.cs.wpi.edu/~aparna/MatMLAESJuly14.pdf
 - X. Zhang, C. Hu, and H. Li, “Semantic Query on Materials Data Based on Mapping MatML to an OWL Ontology,” Data Science Journal, vol. 8. Ubiquity Press, Ltd., pp. 1–17, 2009. doi: 10.2481/dsj.8.1. [Online]. Available: https://datascience.codata.org/articles/10.2481/dsj.8.1
+- https://groups.oasis-open.org/higherlogic/ws/public/download/4629/Matml%203.0%20Schema.pdf
