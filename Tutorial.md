@@ -5,6 +5,7 @@ The tutorial herein uses an example MatML file, found in [elematic\res\example_m
 TK
 
 # API Tutorial
+The Python api (`elematic.api`) is more or less a one-to-one conversion of the XML schema to a Python classes data structure, originally generated programmatically by the [generateDS](http://www.davekuhlman.org/generateDS.htm) program. In short, if a tag in the XML schema is `BulkDetails`, its corresponding class in the api is also `BulkDetails`.
 
 ## Load MatML file
 
