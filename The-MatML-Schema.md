@@ -11,6 +11,63 @@ Numerous literature have been published on the history, development, and applica
 
 # MatML for the User
 
+The MatML schema has a straightforward architecture when viewed from afar. Simply, every MatML file has a top-most element called `MatML_Doc` which contains at least one `Material` (or possibly more), and optionally, `Metadata`.
+
+The `Material` element contains information about the material, such as property data, attributes, etc. Those property data are contained in either `BulkDetails` (which may occur once or not at all), or `ComponentDetails` (which may occur any number of times). The difference between these is that `ComponentDetails` is appropriate for a particular layer, phase, or some other sub-component of a material, whereas naturally, `BulkDetails` describes the material overall. So for instance, the material card for a carbon fiber reinforced polymer may have a `BulkDetails` which defines the `Name` of the overall material, but there are subsequent `ComponentDetails` for each of the fiber and matrix components.
+
+```mermaid
+graph LR
+    MatML_Doc[`MatML_Doc`\nTop-Most Element]
+    Material[`Material`\nContains property information]
+    Metadata[`Metadata`\nContains property definitions]
+    BulkDetails[`BulkDetails`\nContains bulk information]
+    ComponentDetails[`ComponentDetails`\nContains component information]
+    
+    MatML_Doc -->|at least one| Material
+    MatML_Doc -->|at most one| Metadata
+    Material -->|at most one| BulkDetails
+    Material -->|any number| ComponentDetails
+```
+The `Metadata` contains the definitions of property data and other elements within the `Material` elements.
+
+Looking more closely at the `BulkDetails` element, it comprises ten child elements, spanning description information (like specification and form), as well as property data such as the processing details and actual `PropertyData`. Each of these elements, in turn, have additional child elements. For instance, the `PropertyData` element has seven attributes and five child elements.
+
+```mermaid
+graph TD
+    BulkDetails --> Name
+    BulkDetails --> Class
+    BulkDetails --> Subclass
+    BulkDetails --> Specification
+    BulkDetails --> Source
+    BulkDetails --> PropertyData
+    BulkDetails --> Form
+    BulkDetails --> ProcessingDetails
+    BulkDetails --> Characterization
+    BulkDetails --> Notes
+
+    PropertyData[PropertyData\nproperty\ntechnique\nsource\nspecimen\ntest\ndelimiter\nquote] --> Data
+    PropertyData --> Qualifier
+    PropertyData --> Uncertainty
+    PropertyData --> ParameterValue
+    PropertyData --> N[Notes]
+```
+
+The attributes refer to definitions found in the `Metadata`. For instance there is a `PropertyDetails` element which has a certain `id`. The `property` attribute of a `PropertyData` element corresponds to that of the `PropertyDetails`'s `id`.
+
+```mermaid
+graph LR
+    Metadata
+    Metadata --> AuthorityDetails
+    Metadata --> DataSourceDetails
+    Metadata --> MeasurementTechniqueDetails
+    Metadata --> ParameterDetails
+    Metadata --> PropertyDetails
+    Metadata --> SourceDetails
+    Metadata --> SpecimenDetails
+    Metadata --> TestConditionDetails
+```
+
+
 <details>
 <summary>Example MatML File - Aluminum Alloy from a Printed Handbook</summary>
 
