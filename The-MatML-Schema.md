@@ -33,7 +33,7 @@ The `Metadata` contains the definitions of property data and other elements with
 Looking more closely at the `BulkDetails` element, it comprises ten child elements, spanning description information (like specification and form), as well as property data such as the processing details and actual `PropertyData`. Each of these elements, in turn, have additional child elements. For instance, the `PropertyData` element has seven attributes and five child elements.
 
 ```mermaid
-graph TD
+graph LR
     BulkDetails --> Name
     BulkDetails --> Class
     BulkDetails --> Subclass
