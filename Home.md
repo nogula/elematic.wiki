@@ -9,6 +9,7 @@ Welcome to elematic's wiki, serving as the documentation for the package. elemat
 1. `elematic.gui`: (not yet implemented) provides a means of visually inspecting and editing MatML data.
 
 # Credits & Acknowledgements
+- This project is based entirely on the MatML schema, originally developed by NIST.
 - The initial API was created by conversion of the MatML 3.1 schema to a Python data structure via [generateDS](http://www.davekuhlman.org/generateDS.htm) by Dave Kuhlman.
 
 # See Also
